@@ -1,0 +1,10 @@
+# Zentrale CI-Vorlagen der Plattform.
+# Die Bausteine tragen eigene rules und greifen nur dort, wo sie Sinn
+# haben - ein Projekt ohne platformio.ini bekommt keinen Firmware-Job.
+#
+# Eigene Jobs koennen darunter ergaenzt werden; die Stages sind
+# pruefen, bauen, testen und berichten.
+include:
+  - project: "platform/ci-templates/gitlab-ci"
+    ref: main
+    file: "/vorlagen/alles.yml"
