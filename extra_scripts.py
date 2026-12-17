@@ -1,3 +1,5 @@
+# PlatformIO-Extraskript: SCons stellt Import() und env zur Laufzeit bereit.
+# ruff: noqa: F821
 import gzip
 import os
 import subprocess
@@ -51,7 +53,7 @@ def compress_to_c_array(srcFile, dstFile, varName, dataConvertFunc=None):
         # Write the C-style array string to the destination file
         try:
             os.remove(dstFile)
-        except:
+        except FileNotFoundError:
             pass
         with open(dstFile, "w") as f:
             f.write(
