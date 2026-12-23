@@ -3,6 +3,8 @@
 
 # USB Army Penetrator
 
+> ***Small Port. Vast Attack Surface.***
+
 [![CI](https://github.com/G4MEOVER18/usb-army-penetrator/actions/workflows/platformio-build.yml/badge.svg)](https://github.com/G4MEOVER18/usb-army-penetrator/actions/workflows/platformio-build.yml)
 
 **Fork von [USB Army Knife by i-am-shodan](https://github.com/i-am-shodan/USBArmyKnife)** — erweitert um CYD-Board-Support, verbessertes T-Dongle-UI und G4MEOVER RadioRemote.
@@ -33,6 +35,8 @@ Dieser Fork ergänzt:
 ---
 
 ## Features
+
+> *The Battlefield Behind the Connector.*
 
 - **USB HID Angriffe** — DuckyScript BadUSB, unterstützt mehrere Tastatur-Layouts
 - **Mass Storage Emulation** — als USB-Laufwerk oder CDROM erscheinen
@@ -268,3 +272,7 @@ Wenn dieses Projekt deiner eigenen Forschung geholfen hat:
 
 **Bitcoin:** `39vZWmnUwDReQ15BwqQXzyqVQ6U8LardEf`  
 **PayPal:** [paypal.me/Freakbank1](https://paypal.me/Freakbank1)
+
+---
+
+<p align="center"><em>Trust Ends at the Port.</em></p>
